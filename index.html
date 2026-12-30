@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <!-- Configurações da página -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <!-- Título e descrição -->
+    <title>Saulo Michel — Front-end</title>
+
+
+    <!-- Fontes do Google -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Sora:wght@400;600;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Arquivo CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho e navegação -->
+    <header>
+        <div class="wrap">
+
+            <b>&lt;saulo /&gt;</b>
+
+            <nav aria-label="Principal">
+                <a href="#projetos">Projetos</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="wrap">
+
+        <!-- Apresentação inicial -->
+        <section class="hero">
+
+            <div>
+                <h1>Saulo Michel, desenvolvimento front-end</h1>
+
+                <p>
+                    Estudante de Análise e Desenvolvimento de Sistemas em busca de estágio
+                    em front-end. Construo páginas com HTML, CSS e JavaScript.
+                </p>
+
+                <!-- Botões de navegação -->
+                <a class="btn fill" href="#projetos">Ver projetos</a>
+                <a class="btn" href="#contato">Falar comigo</a>
+            </div>
+
+            <!-- Demonstração interativa feita só com CSS -->
+            <div class="demo">
+                <fieldset>
+                    <legend>Cor</legend>
+                    <label><input type="radio" name="cor" id="verde" checked> Verde</label>
+                    <label><input type="radio" name="cor" id="petroleo"> Petróleo</label>
+                    <label><input type="radio" name="cor" id="oliva"> Oliva</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Borda</legend>
+                    <label><input type="radio" name="borda" id="reta"> Reta</label>
+                    <label><input type="radio" name="borda" id="suave" checked> Suave</label>
+                    <label><input type="radio" name="borda" id="redonda"> Redonda</label>
+                </fieldset>
+
+                <div class="palco"><span class="amostra">Meu botão</span></div>
+
+                <pre aria-label="CSS do botão acima"><i>.botao</i> {
+    background: <em class="v-cor"></em>;
+    border-radius: <em class="v-borda"></em>;
+}</pre>
+            </div>
+
+        </section>
+
+        <!-- Seção de projetos -->
+        <section id="projetos">
+
+            <h2>Projetos</h2>
+
+            <div class="grid">
+
+                <article class="destaque">
+                    <h3>Este portfólio</h3>
+
+                    <p>
+                        Página responsiva, com tema claro e escuro e uma demonstração
+                        interativa sem JavaScript.
+                    </p>
+
+                    <small>HTML, CSS</small>
+                </article>
+
+                <article>
+                    <h3>Sistema de Gestão de Estoque</h3>
+
+                    <p>
+                        Sistema de Gestão de Estoque desenvolvido com o objetivo de facilitar o controle e o gerenciamento de produtos, permitindo acompanhar as movimentações de entrada e saída, monitorar quantidades disponíveis e organizar as informações de maneira prática e eficiente.
+                    </p>
+
+                    <p>
+                        O projeto busca otimizar o gerenciamento de inventário, reduzir falhas no controle de mercadorias e proporcionar uma visualização clara das informações, tornando o processo de gestão mais organizado e intuitivo.
+                    </p>
+
+                    <small>HTML, CSS, JavaScript</small>
+                </article>
+
+                <article>
+                    <h3>Gestão Financeira Pessoal</h3>
+
+                    <p>
+                        Desenvolvimento de uma aplicação web front-end voltada ao gerenciamento financeiro pessoal, com o objetivo de facilitar o controle de receitas, despesas e saldo disponível. O sistema permite acompanhar a movimentação financeira de forma organizada e visualizar os gastos por meio de gráficos, auxiliando no planejamento e na organização das finanças.
+                    </p>
+
+                    <small>HTML, CSS, JavaScript, C</small>
+                </article>
+
+            </div>
+
+            <h2>Base em lógica</h2>
+
+            <div class="grid">
+
+                <!-- Projeto 1 -->
+                <article>
+                    <h3>Árvore binária de busca</h3>
+
+                    <p>
+                        Programa com menu para inserir, remover e percorrer elementos
+                        em pré-ordem, em ordem e pós-ordem.
+                    </p>
+
+                    <small>C, estruturas de dados</small>
+                </article>
+
+                <!-- Projeto 2 -->
+                <article>
+                    <h3>Lista simplesmente encadeada</h3>
+
+                    <p>
+                        Cadastro com inclusão, consulta, alteração, remoção
+                        e listagem de registros.
+                    </p>
+
+                    <small>C, ponteiros</small>
+                </article>
+
+                <!-- Projeto 3 -->
+                <article>
+                    <h3>Calculadora interativa</h3>
+
+                    <p>
+                        Quatro operações escolhidas em um menu,
+                        com o código dividido em funções.
+                    </p>
+
+                    <small>C, do/while, switch</small>
+                </article>
+
+                <!-- Projeto 4 -->
+                <article>
+                    <h3>Cardápio digital</h3>
+
+                    <p>
+                        Menu de restaurante com opções de café da manhã,
+                        almoço e jantar.
+                    </p>
+
+                    <small>C, switch</small>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Seção sobre mim -->
+        <section id="sobre">
+
+            <h2>Sobre mim</h2>
+
+            <p>
+                Olá! Me chamo Saulo Alves, tenho 19 anos e sou estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário Jorge Amado (UNIJORGE), atualmente cursando o terceiro semestre.
+            </p>
+
+            <p>
+                Tenho grande afinidade com o desenvolvimento web, especialmente com a área de Front-end, onde busco aprimorar minhas habilidades na criação de interfaces modernas, intuitivas e responsivas.
+            </p>
+
+            <p>
+                Possuo conhecimento intermediário na linguagem de programação C e estou constantemente buscando expandir meus conhecimentos, aprender novas tecnologias e desenvolver projetos que contribuam para meu crescimento profissional.
+            </p>
+
+            <p>
+                Sou motivado pela tecnologia e pelo aprendizado contínuo, sempre em busca de novos desafios e oportunidades para evoluir como desenvolvedor.
+            </p>
+
+            <p>
+                Também já fiz atividades de levantamento de requisitos
+                e de métodos ágeis.
+            </p>
+
+        </section>
+
+        <!-- Seção de contato -->
+        <section id="contato">
+
+            <h2>Contato</h2>
+
+            <p>
+                E-mail:
+                <a href="mailto:saulomichel123@gmail.com">
+                    saulomichel123@gmail.com
+                </a>
+            </p>
+
+            <p>
+                GitHub:
+                <a
+                    href="https://github.com/slayntf"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    github.com/slayntf
+                </a>
+            </p>
+
+            <p>
+                LinkedIn:
+                <a
+                    href="https://www.linkedin.com/in/saulomichelsa"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    linkedin.com/in/saulomichelsa
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="wrap">
+        <p>Saulo Michel Silva Alves</p>
+    </footer>
+
+</body>
+</html>
